@@ -4,6 +4,8 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.layout.Column
+import androidx.compose.material3.Text
 import com.example.solidcleancodes.Depenc_solid.mainDependSolid
 import com.example.solidcleancodes.ui.theme.SOLIDCLEANCODESTheme
 
@@ -14,6 +16,12 @@ class MainActivity : ComponentActivity() {
         setContent {
             SOLIDCLEANCODESTheme {
                 mainDependSolid()
+
+                Column() {
+
+
+                    Text("hello world")
+                }
             }
         }
     }

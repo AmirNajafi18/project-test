@@ -1,0 +1,33 @@
+package com.example.solidcleancodes
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import com.example.solidcleancodes.Depenc_solid.mainDependSolid
+import com.example.solidcleancodes.ui.theme.SOLIDCLEANCODESTheme
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent {
+            SOLIDCLEANCODESTheme {
+                mainDependSolid()
+            }
+        }
+    }
+}
+//setContent {
+//    SOLIDCLEANCODESTheme {
+//
+//    }
+//}
+//val netInfo = netInformation()
+//if (netInfo.getNetState(this)){
+//
+//}
+//else
+//ErrorNetHandler().ShowError(this)
+//}
+//}
